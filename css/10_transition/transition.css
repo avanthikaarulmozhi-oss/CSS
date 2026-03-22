@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    background-color: black;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.inner{
+    background-color: brown;
+    height: 300px;
+    width:400px ;
+
+   transition-property: all; 
+    /* transition-duration: 2s; */
+    /* transition-timing-function: ease-in; */
+    /* transition-delay:4s; */
+}
+.inner:hover{
+    border-radius: 50%;
+    background-color: blueviolet;
+}
+

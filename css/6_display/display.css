@@ -1,0 +1,51 @@
+
+/* div.box#box${box-$}*4*/
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    height: 600px;
+    width: 500px;
+    border: 5px solid black;
+    margin-top: 20px;
+    margin-left: 20px;
+    padding-left: 20px;
+    padding-top: 30px;
+}
+.container > .box{
+    height: 70px;
+    width: 80px;
+    border:2px solid red;
+    margin-bottom: 20px;
+}
+.container > #box1{
+    display: block;
+}
+.container > #box2{
+    display: block;
+}
+.container > #box3{
+    display:block;
+}
+.container > #box4{
+    display:block
+}
+.container > .b:hover{
+    color: white;
+    background-color: blueviolet;
+    border-radius: 4px;
+    
+}
+.container > p{
+    color: blueviolet;
+    font-style: italic ;
+    font-weight: 2px;
+    display:flex;
+    justify-content: flex-end;
+    align-items: self-end;
+    margin-top: 20px;
+}
+

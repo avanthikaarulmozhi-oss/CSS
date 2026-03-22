@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.car{
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    flex-direction:row;
+    border-radius: 30px;
+}
+.car>.s{
+    flex-basis: 50%;
+    background-color: wheat;
+    border-radius: 2opx;
+}
+.s>.container{
+    height:50vh;
+    flex-basis: 50%;
+    background-color: blue;
+}
+.s>.card{
+    height: 50vh;
+    flex-basis: 50%;
+}
+.car>.box{
+    flex-basis:50%;
+    background-color: aqua;
+    border-radius: 20px;
+    text-align: center;
+}

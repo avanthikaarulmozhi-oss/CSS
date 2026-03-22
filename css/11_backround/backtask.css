@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.a{
+    height: 100vh;
+    width: 100vw;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: repeat-x;
+}
+#sec1{
+  
+    background-image: url("../../Images/pexels-pixabay-349758.jpg");
+
+}
+#sec2{
+background-image: url("../../Images/pexels-kevin-blanzy-440998-1156507.jpg");}
+#sec3{
+background-image: url("../../Images/pexels-miami302-24287033.jpg");}
+#sec4{
+background-image: url("../../Images/pexels-rachel-claire-4857743.jpg");}
+#sec1 > h1{
+    color: white;
+    text-transform: uppercase;
+}
+#sec2 > h1{
+    color: white;
+    text-transform: uppercase;
+}#sec3 > h1{
+    color: white;
+    text-transform: uppercase;
+}#sec4 > h1{
+    color: white;
+    text-transform: uppercase;
+}
+#sec1 > p{
+    font-size:30px;
+    color: white;
+}
+#sec2 > p{
+    font-size:30px;
+    color: white;
+}#sec3 > p{
+    font-size:30px;
+    color: white;
+}#sec4 > p{
+    font-size:30px;
+    color: white;
+}

@@ -1,0 +1,76 @@
+*{
+    padding: 0%;
+    margin: 0px;
+    box-sizing: border-box;
+}  
+.cont{
+    border-radius: 5px;
+    display: block;
+    margin: 5px;
+    background-color:blue;
+    height: 300px;
+    width: 400px;
+    padding-top: 20px;
+    padding-left: 30px;
+     margin-top: 180px;
+    margin-left: 200px;
+}
+
+.cont > button#p1{
+    display:block;
+    border-radius: 9px;
+    height: 30px;
+    width: 300px;
+    margin-top: 20px;
+    font-size: 20px;
+    font-style: italic;
+    border: none;
+}
+.cont > button.p2{
+    display: block;
+    margin-top:20px;
+    height: 30px;
+    width: 300px;
+    border-radius:9px;
+    font-size: 20px;
+    font-style: italic;
+    border: none;
+}
+.cont > button.p3{
+    display: block;
+    margin-top: 20px;
+    height: 30px;
+    width: 300px;
+    border-radius: 9px;
+    font-size: 20px;
+    font-style: italic;
+    border: none;
+}
+.cont > button.p4{
+    display: block;
+    margin-top: 20px;
+    height: 30px;
+    width: 300px;
+    border-radius: 9px;
+    font-size: 20px;
+    font-style: italic;
+    border: none;
+}
+.cont > button#p1:hover{
+    color:white;
+    background-color: crimson; 
+}
+.cont > button.p2:hover{
+     color:white;
+    background-color: crimson;   
+}
+.cont > button.p3:hover{
+     color:white;
+    background-color: crimson;   
+}.cont > button.p4:hover{
+     color:white;
+    background-color: crimson;   
+}
+.cont:hover{
+    background-color:olive
+}

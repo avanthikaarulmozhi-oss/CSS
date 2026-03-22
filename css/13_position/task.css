@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background-image: linear-gradient(to right,blue,rgb(189, 150, 189));
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+}
+.outer >.inner{
+    height: 400px;
+    width: 400px;
+    border-radius: 10px;
+    background-image: linear-gradient(to right,yellow,red);
+    box-shadow: 2px 3px 4px;
+    position: relative;
+}
+.inner >.i{
+    height: 300px;
+    width: 350px;
+    position: absolute;
+    left: 80px;
+    top: 80px;
+}
+.inner>.s{
+    height: 450px;
+    width: 250px;
+    position: absolute;
+    left: 50px;
+    bottom: 20px;
+    
+
+}
+ .inner>.v{
+    height: 100px;
+    width: 120px;
+    position: absolute;
+    bottom: 40px;
+    left: 70px;
+    animation: discount 2s linear alternate;
+}
+@keyframes discount{
+    from{
+        transform: rotate();
+    }
+    to{
+        transform: rotate(270deg);
+        
+    }
+}

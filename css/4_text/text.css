@@ -1,0 +1,56 @@
+
+.nav{
+    background-color: antiquewhite;
+    height: 80px;
+    text-decoration: underline;
+}
+
+.main{
+    background-color: blueviolet;
+    text-transform: capitalize;
+}
+
+.nav > h1{
+    font-style: italic;
+}
+
+.main > h2{
+    text-align: center;
+    text-transform: capitalize;
+    color: white;
+    letter-spacing: 1.5px;
+    text-shadow: -2px -3px 1px rgb(115, 255, 0);
+}
+
+.main > p {
+    font-size: 21px;
+    color: white;
+    text-align: justify;
+    text-transform: capitalize;
+    word-spacing: 5px;
+    /* text-indent: 50px; */
+
+
+}
+ a{
+    color: rgb(165, 42, 42);
+    font-size: 20px;
+    text-decoration: none;
+     
+ }
+ol > li{
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+
+
+
+
+
+
+
+
+
+

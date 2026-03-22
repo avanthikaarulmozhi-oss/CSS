@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background: linear-gradient(wheat,orange);
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.inner{
+    height: 400px;
+    width: 400px;
+    background-color:white;
+}
+.inner > .a{
+    height: 50px;
+    width: 400px;
+    display: flex;
+}
+.inner > .a> #b{
+    height: 50px;
+    width: 50px;
+    background-color:black;
+}
+.inner > .a > #w{
+    height: 50px;
+    width: 50px;
+    background-color:white;
+}

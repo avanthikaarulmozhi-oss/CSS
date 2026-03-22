@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    height: 90vh;
+    border: 2px solid black;
+    display: grid;
+    grid-template-columns: 200px 200px 200px;
+    grid-row: 400px;
+    justify-content: center;
+    align-content: center;
+    gap: 10px;
+
+}
+.container > .box{
+    border: 2px solid red;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container > #box-1{
+    grid-column: span 3;
+}
+.container > #box-2{
+    grid-row: span 2;
+}
+.container>#box-3{
+    grid-column: span 2;
+}
+.container >#box-8{
+    grid-row: span 2;
+}

@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    background-color: beige;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+nav > ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+nav > h1{
+    font-weight: 2px;
+    color: burlywood;
+}
+nav > h1 > span{
+    color: orange;
+    font-style: italic;
+}
+nav > .r button:hover{
+    background-color:blue;
+    color:white;
+    border: none;
+    border-radius: 9px;
+}

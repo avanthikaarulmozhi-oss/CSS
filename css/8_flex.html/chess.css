@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background-color:black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.inner{
+    height: 400px;
+    width: 400px;
+    background-color:white;
+}
+.inner > .al{
+    height: 50px;
+    width: 400px;
+    background-color: aqua;
+    display: flex;
+}
+.inner > .al > #u{
+    height: 50px;
+    width: 50px;
+    background-color: white;
+}
+.inner > .al > #l{
+    height: 50px;
+    width: 50px;
+    background-color:black;
+}
+.inner > .al > #u{
+    height: 50px;
+    width: 50px;
+    background-color: white;
+}
+.inner > .al > #l{
+    height: 50px;
+    width: 50px;
+    background-color:black;
+}
+.inner > .al > #u{
+    height: 50px;
+    width: 50px;
+    background-color: white;
+}
+.inner > .al > #l{
+    height: 50px;
+    width: 50px;
+    background-color:black;
+}
+.inner > .al > #u{
+    height: 50px;
+    width: 50px;
+    background-color: white;
+}
+.inner > .al > #l{
+    height: 50px;
+    width: 50px;
+    background-color:black;
+}
+.inner > .a{
+    height: 50px;
+    width: 400px;
+    background-color: aqua;
+    display: flex;
+}
+.inner > .a > #a1{
+    height: 50px;
+    width: 50px;
+    background-color: black;
+}
+.inner > .a > #b{
+    height: 50px;
+    width: 50px;
+    background-color:white;
+}
+.inner > .a > #c{
+    height: 50px;
+    width: 50px;
+    background-color: black;
+}
+.inner > .a > #d{
+    height: 50px;
+    width: 50px;
+    background-color:white;
+}.inner > .a > #e{
+    height: 50px;
+    width: 50px;
+    background-color: black;
+}
+.inner > .a > #f{
+    height: 50px;
+    width: 50px;
+    background-color:white;
+}.inner > .a > #g{
+    height: 50px;
+    width: 50px;
+    background-color: black;
+}
+.inner > .a > #h{
+    height: 50px;
+    width: 50px;
+    background-color:white;
+}.inner > .b{
+    height: 50px;
+    width: 400px;
+    background-color: aqua;
+    display: flex;
+}
+.inner > .b > #b1{
+    height: 50px;
+    width: 50px;
+    background-color: white;
+}
+.inner > .b > #c1{
+    height: 50px;
+    width: 50px;
+    background-color:black;
+}
+.inner > .b > #d1{
+    height: 50px;
+    width: 50px;
+    background-color: white;
+}
+.inner > .b > #e1{
+    height: 50px;
+    width: 50px;
+    background-color:black;
+}
+.inner > .b > #f1{
+    height: 50px;
+    width: 50px;
+    background-color: white;
+}
+.inner > .b > #g1{
+    height: 50px;
+    width: 50px;
+    background-color:black;
+}
+.inner > .b > #h1{
+    height: 50px;
+    width: 50px;
+    background-color: white;
+}
+.inner > .b > #i1{
+    height: 50px;
+    width: 50px;
+    background-color:black;
+}

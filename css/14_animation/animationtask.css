@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background-image: linear-gradient(red,orange);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.outer > .cont1{
+    height: 300px;
+    width: 300px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cont1 > .box1{
+    height: 50px;
+    width:50px;
+    border-top: 2px;
+    border:2px solid green;
+} 
+@keyframes rotate{
+    from{
+        tranform:rotate(o);
+    }
+    to{
+        transform:rotate(360deg);
+        border-radius: 20px;
+        border-top: 2px;
+    }
+}  

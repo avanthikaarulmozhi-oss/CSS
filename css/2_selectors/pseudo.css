@@ -1,0 +1,97 @@
+
+nav{
+    background-color: blueviolet;
+}
+nav > h2:hover{
+    color: brown;
+    text-decoration: underline;
+    font-style: italic;
+
+}
+
+header{
+    height: 250px;
+    background-color: chartreuse;
+}
+
+header > h1{
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+
+
+header > h2:active{
+    color: darkmagenta;
+}
+section{
+    background-color:rgb(20, 220, 97);
+}
+
+section > h1:nth-child(2){
+    color: deepskyblue;
+}
+section > p:nth-child(6){
+    color: goldenrod;
+}
+/*li*4=list 4 and li{list-$}*10=10 list*/
+section > ol > li:nth-child(2n){
+    background-color: palevioletred;
+}
+
+section > ol > li:nth-child(2n+1){
+    background-color: olive;
+}
+article > h1 {
+    text-align: center;
+    text-transform: capitalize;
+}
+article > p{
+    font-size: 20px;
+    text-align: justify;
+}
+
+article > p::first-letter{
+    font-size: 50px;
+}
+
+article > p::first-line{
+    font-style: italic;
+}
+article > h1::before{
+    content: "***";
+    color: blueviolet;
+}
+article > h1::after{
+    content: "!!";
+    color: lawngreen;
+}
+
+article ::selection{
+    background-color: indianred;
+    color: khaki;
+}
+article >ol >li::marker
+{
+    color:brown;
+}
+article >ol >li:nth-child(2n+1)::marker
+{
+    color: blue;
+}
+
+form  input[type="text"]{
+    background-color: chartreuse;
+}
+
+.container > a[target=""]{
+    font-size: 20px;
+    font-style: italic;
+}
+
+
+
+
+
+
+

@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    background-color:white;
+    align-items: center;
+    
+}
+.inner{
+    border-radius: 10px;
+    margin-bottom: 10px;
+    background-color:pink;
+    height: 300px;
+    width: 300px;
+    padding:10px 30px;
+    overflow-y: scroll ;
+    cursor: pointer;
+
+}
+/* overflow:hidden;
+overflow:scroll;
+overflow:auto;
+overflow-y:scroll;*/
+.inner >h1{
+    text-align: center;
+    text-transform:uppercase;
+    letter-spacing: 1.2px;
+    margin-bottom: 10px;
+}
+.inner > p{
+    font-size: 15px;
+    text-align: justify;
+}
+::-webkit-scrollbar{
+    display: none;
+    
+}

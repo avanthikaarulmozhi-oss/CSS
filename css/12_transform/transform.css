@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.section{
+    height: 70px;
+    width: 80px;
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    border: 2px solid black;
+}
+.outer > #sec1{
+    background-color: yellow;
+    transition: all 2s ease-in;
+}
+.outer > #sec1:hover{
+    transform: translateX(200px);
+    /*transform:translateX(200)-right;
+    /*transform:translateX(-200)-left;
+    /*transform:translateY(200)-down;
+    /*transform:translateY(200)-up;
+    /*transform:translate(200)-up;
+    /* /*transform:translateY(200)-up; */
+}
+.outer > #sec2{
+    background-color:green;
+    transition: all 2s ease-in;
+}
+.outer > #sec2:hover{
+    transform: rotate(360deg);
+}
+.outer > #sec3{
+    background-color:blue;
+    transition: all 2s ease-in;
+}
+.outer > #sec3:hover{
+    transform: scale(1.5);
+}
+.outer > #sec4{
+    background-color: red;
+    transition: all 2s ease-in;
+}
+.outer > #sec4:hover{
+    transform: skew(60deg);
+}
+.outer > #sec5{
+    background-color: orange;
+    transition: all 2s ease-in;
+}
+.outer > #sec5:hover{
+    transform: translate(-200px,200px) rotate(180deg) scale(3.5) skew(90deg);
+}

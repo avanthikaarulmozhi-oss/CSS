@@ -1,0 +1,31 @@
+
+/*!1.tagname selector*/
+nav{
+    background-color: aqua;
+    height: 100px;
+}
+main{
+    height: 250px;
+    background-color: brown;
+}
+/* 2.id selecgtor*/
+#logo{
+    color: beige;
+}
+section{
+    height: 250px;
+    background-color: bisque;
+}
+
+.para{
+    color: rgb(42, 165, 58);
+}
+/*universal selector*/
+*{
+    text-align: center;
+    font-style: italic;
+}
+/* 5.group selector id is logo and p is class*/
+p,#logo{
+    text-decoration: underline;
+}

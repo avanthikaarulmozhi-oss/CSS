@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.outer>.inner{
+    height: 90vh;
+    width: 90vw;
+    /* background-color: aqua; */
+}
+nav{
+    height: 15vh;
+    width: 90vw;
+    background-color:white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+nav>ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.inner>.a{
+    height: calc(90vh-50px);
+    /* background-color: brown; */
+    display: flex;
+}
+.a>.s{
+    width: 50%;
+    height: 80vh;
+     /* height: calc(90vh-50px); */
+    background-color:white;
+    overflow:hidden;
+    padding: 50px 30px 30px 50px;
+    text-align:justify;
+
+}
+.a>.m{
+    width: 50%;
+    background-color:white;
+  
+}
+.s>p{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+input{
+    width: 300px;
+    height: 30px;
+}
+.s>button{
+    height: 30px;
+    width: 50px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+a>.m {
+   background: url(/Images/pexels-pixabay-349758.jpg); 
+   /* object-fit: cover; */
+}
+.ap{
+    padding-top: 400px;
+    padding-left: 400px;
+}
+

@@ -1,0 +1,12 @@
+h1{
+    color: blue;
+    text-align:center;
+    text-decoration: underline;
+    font-style: italic;
+    text-transform: capitalize ;
+}
+h2{
+    color: blueviolet;
+    font-style: italic;
+    text-transform: capitalize;
+}
